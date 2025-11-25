@@ -6,34 +6,49 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CSS Only Header</title>
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 
 <body>
 
+
+  <!-- HEADER -->
+
+
   <header class="header">
     <a href="#" class="logo">Fine</a>
-
     <input class="menu-btn" type="checkbox" id="menu-btn" />
-
     <label class="menu-icon" for="menu-btn">
       <span class="navicon"></span>
     </label>
 
     <ul class="menu">
       <li><a href="#home">Home</a></li>
-      <li><a href="#about">About</a></li>
+      <li><a href="#home">About</a></li>
       <li><a href="#services">Services</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
   </header>
-  <section class="hero-section">
+
+
+  <!-- HERO-SECTION -->
+
+
+  <section class="hero-section" id="home">
     <div class="hero-content">
       <h1>The Future is Now</h1>
       <p class="subheadline">Discover the innovation that changes everything. Fast, reliable, and built for you.</p>
       <a href="#buy-now" class="cta-button">Get Started</a>
     </div>
   </section>
-  <section id="features" class="features-section">
+
+
+  <!-- FEATURE-SECTION -->
+
+
+  <section id="services" class="features-section">
 
     <div class="section-header">
       <h2>Why Choose Us</h2>
@@ -68,6 +83,11 @@
 
     </div>
   </section>
+
+
+  <!-- PRICING-SECTION -->
+
+
   <section class="pricing-section" id="pricing">
     <div class="section-header">
       <h2>Simple Pricing</h2>
@@ -122,7 +142,10 @@
 
     </div>
   </section>
-  <footer class="footer-section">
+
+  <!-- FOOTER -->
+
+  <footer class="footer-section" id="contact">
     <div class="footer-grid">
 
       <div class="footer-col about">
@@ -136,7 +159,7 @@
         <h4>Quick Links</h4>
         <ul>
           <li><a href="#home">Home</a></li>
-          <li><a href="#about">About Us</a></li>
+          <li><a href="#home">About Us</a></li>
           <li><a href="#services">Services</a></li>
           <li><a href="#pricing">Pricing</a></li>
         </ul>
@@ -144,12 +167,14 @@
 
       <div class="footer-col contact">
         <h4>Get In Touch</h4>
-        <p>Email: <a href="mailto:info@brandlogo.com">info@brandlogo.com</a></p>
-        <p>Phone: (555) 123-4567</p>
+        <p>Email: <a href="mailto:info@brandlogo.com">info@fine.com</a></p>
+        <p>Phone: (+91) 123-4567</p>
 
         <div class="social-icons">
-          <a href="#"><span class="icon">📘</span></a> <a href="#"><span class="icon">🐦</span></a> <a href="#"><span
-              class="icon">📸</span></a> <a href="#"><span class="icon">🔗</span></a>
+          <a href="https://x.com/" target="_blank" class="icon"><i class="fa-brands fa-twitter"></i></a>
+          <a href="https://www.facebook.com/" target="_blank" class="icon"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="https://www.instagram.com/" target="_blank" class="icon"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://github.com/" target="_blank" class="icon"><i class="fa-brands fa-github"></i></a>
         </div>
       </div>
     </div>
